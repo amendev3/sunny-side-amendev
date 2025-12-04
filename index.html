@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Frontend Mentor | Sunnyside agency landing page</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <h1 class="logo">Sunnyside</h1>
+        <!-- Icône hamburger -->
+
+        <ul class="sidebar">
+          <li class="" onclick=hidesidear()>
+            <a href="#"
+              ><img class="close"
+                src="images/mobile/close_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg"
+                alt=""
+            /></a>
+          </li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Project</a></li>
+          <li><a href="#">Contacts</a></li>
+        </ul>
+        <ul class="nav-links">
+          <li class="hideonMobile"><a href="#">About</a></li>
+          <li class="hideonMobile"><a href="#">Services</a></li>
+          <li class="hideonMobile"><a href="#">Project</a></li>
+          <li class="hideonMobile"><a href="#">Contacts</a></li>
+          <li class="menu-button" onclick=showsidebar()>
+            <a href="#"
+              ><img 
+                src="images/mobile/menu_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg"
+                alt=""
+            /></a>
+          </li>
+        </ul>
+      </nav>
+      <div class="header-texte">
+        <h2>WE ARE CREATIVES</h2>
+        <img class="arrow" src="images/icon-arrow-down.svg" alt="" />
+      </div>
+    </header>
+    <section class="transforme-section">
+      <div class="transform-txt">
+        <h2>Transform your brand</h2>
+        <p>
+          We are a full-service creative agency specializing in helping brands
+          grow fast. Engage your clients through compelling visuals that do most
+          of the marketing for you
+        </p>
+        <a href="#" class="learn-more yellow">LEARN MORE</a>
+      </div>
+      <div class="transform-img">
+        <img src="images/desktop/image-transform.jpg" alt="" />
+      </div>
+    </section>
+    <section class="Stand-section">
+      <div class="Stand-image">
+        <img src="images/desktop/image-stand-out.jpg" alt="" />
+      </div>
+      <div class="Stand-txt">
+        <h2>Stand out to the right audience</h2>
+        <p>
+          Using a collaborative formula of designers, researchers,
+          photographers, videographers, and copywriters, we’ll build and extend
+          your brand in digital places.
+        </p>
+        <a href="#" class="learn-more red">LEARN MORE</a>
+      </div>
+    </section>
+    <section class="design-section">
+      <div class="graphic block">
+        <h3>Graphic Design</h3>
+        <p>
+          Great design makes you memorable. We deliver artwork that underscores
+          your brand message and captures potential clients' attention.
+        </p>
+      </div>
+
+      <div class="photography block">
+        <h3>Photography</h3>
+        <p>
+          Increase your credibility by getting the most stunning, high-quality
+          photos that improve your business image.
+        </p>
+      </div>
+    </section>
+    <section class="testimonials">
+      <h2>CLIENT TESTIMONIALS</h2>
+      <div class="testimonials-container">
+        <div class="testimonial">
+          <img src="images/image-emily.jpg" alt="client" />
+          <p>We put our trust in Sunnyside and they delivered...</p>
+          <h3>Emily R.</h3>
+          <span class="job">Marketing Director</span>
+        </div>
+        <div class="testimonial">
+          <img src="images/image-thomas.jpg" alt="client" />
+          <p>Sunnyside’s enthusiasm coupled with their keen interest...</p>
+          <h3>Thomas S.</h3>
+          <span class="job">Chief Operating Officer</span>
+        </div>
+        <div class="testimonial">
+          <img src="images/image-jennie.jpg" alt="client" />
+          <p>Incredible end result! Our sales increased over 400%...</p>
+          <h3>Jennie F.</h3>
+          <span class="job">Business Owner</span>
+        </div>
+      </div>
+    </section>
+    <section class="gallery">
+      <div>
+        <img
+          src="images/desktop/image-gallery-milkbottles.jpg"
+          alt="Milkbottles"
+        />
+      </div>
+      <div>
+        <img src="images/desktop/image-gallery-orange.jpg" alt="Orange" />
+      </div>
+      <div><img src="images/desktop/image-gallery-cone.jpg" alt="Cone" /></div>
+      <div>
+        <img
+          src="images/desktop/image-gallery-sugarcubes.jpg"
+          alt="Sugarcubes"
+        />
+      </div>
+    </section>
+    <footer class="footer">
+      <h2 class="footer-logo">Sunnyside</h2>
+      <ul class="footer-links">
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Projects</a></li>
+      </ul>
+      <div class="footer-social">
+        <img src="images/icon-facebook.svg" alt="facebook " />
+        <img src="images/icon-instagram.svg" alt="instagram" />
+        <img src="images/icon-twitter.svg" alt="twitter" />
+        <img src="images/icon-pinterest.svg" alt="pinterest" />
+      </div>
+    </footer>
+    <script>
+     function showsidebar(){
+      const sidebar = document.querySelector('.sidebar')
+      sidebar .style.display = 'flex'
+     }
+     function hidesidear(){
+        const sidebar = document.querySelector('.sidebar')
+      sidebar .style.display = 'none'
+     }
+    </script>
+  </body>
+</html>
