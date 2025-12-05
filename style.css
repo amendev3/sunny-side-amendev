@@ -408,7 +408,7 @@
   list-style: none;
   display: flex;
   justify-content: center;
-  gap: 40px;
+  gap: 20px;
   margin: 40px;
   padding: 0;
 }
@@ -481,7 +481,7 @@
   }
   .arrow {
     display: block;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
 
     /* centre horizontalement */
   }
