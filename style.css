@@ -98,7 +98,7 @@
   display: none;
   color: white;
 }
-.nav-links img{
+.nav-links img {
   color: var(--White);
 }
 @media (max-width: 800px) {
@@ -142,7 +142,7 @@
 .arrow {
   display: block;
   width: 40px;
-  margin: 150px auto 10px; /* push the arrow further down: top right left bottom */
+  margin: 80px auto 10px; /* push the arrow further down: top right left bottom */
 }
 .hamburger {
   display: none; /* caché sur desktop */
@@ -473,7 +473,7 @@
     text-align: center;
   }
   .header-texte h2 {
-    font-size: 65px;
+    font-size: 40px;
     letter-spacing: 3px;
     margin-bottom: 20px;
     font-weight: 900;
